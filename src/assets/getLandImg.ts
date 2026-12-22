@@ -40,7 +40,7 @@ const landNormalImg: Partial<Record<LandType, ImmutablePair>> = {
   [LandName.LAVA]: ['land_lava', lavaImg],
   [LandName.SUN_SPIRE_PEAKS]: ['land_sunspire-peaks', sunSpirePeaksImg],
   [LandName.GOLDEN_PLAINS]: ['land_golden-plains', goldenPlainsImg],
-  [LandName.CRISTAL_BASIN]: ['land_crystal-basin', crystalBasinImg],
+  [LandName.CRYSTAL_BASIN]: ['land_crystal-basin', crystalBasinImg],
   [LandName.MISTY_GLADES]: ['land_misty-glades', mistyGladesImg],
   [LandName.SHADOW_MIRE]: ['land_shadow-mire', shadowMireImg],
   [LandName.BLIGHTED_FEN]: ['land_blighted-fen', blightedFenImg],

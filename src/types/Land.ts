@@ -17,7 +17,7 @@ export const LandName = {
   GOLDEN_PLAINS: 'Golden Plains',
   HEARTWOOD_GROVE: 'Heartwood Grove',
   VERDANT_GLADE: 'Verdant Glade',
-  CRISTAL_BASIN: 'Crystal Basin',
+  CRYSTAL_BASIN: 'Crystal Basin',
   MISTY_GLADES: 'Misty Glades',
   SHADOW_MIRE: 'Shadow Mire',
   BLIGHTED_FEN: 'Blighted Fen',

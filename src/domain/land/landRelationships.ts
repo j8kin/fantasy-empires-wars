@@ -4,7 +4,7 @@ import type { LandType } from '../../types/Land';
 const surroundingLands: Partial<Record<LandType, LandType[]>> = {
   [LandName.SUN_SPIRE_PEAKS]: [LandName.DARK_FOREST, LandName.HILLS],
   [LandName.HEARTWOOD_GROVE]: [LandName.SWAMP, LandName.GREEN_FOREST],
-  [LandName.CRISTAL_BASIN]: [LandName.DESERT, LandName.HILLS],
+  [LandName.CRYSTAL_BASIN]: [LandName.DESERT, LandName.HILLS],
   [LandName.VOLCANO]: [LandName.MOUNTAINS, LandName.DARK_FOREST],
   [LandName.SHADOW_MIRE]: [LandName.PLAINS, LandName.SWAMP],
 };
@@ -20,7 +20,7 @@ export const getSurroundingLands = (landType: LandType): LandType[] => {
 const nearbySpecialLands: Partial<Record<LandType, LandType>> = {
   [LandName.SUN_SPIRE_PEAKS]: LandName.GOLDEN_PLAINS,
   [LandName.HEARTWOOD_GROVE]: LandName.VERDANT_GLADE,
-  [LandName.CRISTAL_BASIN]: LandName.MISTY_GLADES,
+  [LandName.CRYSTAL_BASIN]: LandName.MISTY_GLADES,
   [LandName.VOLCANO]: LandName.LAVA,
   [LandName.SHADOW_MIRE]: LandName.BLIGHTED_FEN,
 };
@@ -44,7 +44,7 @@ export const getSpecialLandKinds = (): LandType[] => [
   LandName.GOLDEN_PLAINS,
   LandName.HEARTWOOD_GROVE,
   LandName.VERDANT_GLADE,
-  LandName.CRISTAL_BASIN,
+  LandName.CRYSTAL_BASIN,
   LandName.MISTY_GLADES,
   LandName.SHADOW_MIRE,
   LandName.BLIGHTED_FEN,
@@ -72,6 +72,6 @@ export const getMainSpecialLandKinds = (): LandType[] => [
   LandName.VOLCANO,
   LandName.SUN_SPIRE_PEAKS,
   LandName.HEARTWOOD_GROVE,
-  LandName.CRISTAL_BASIN,
+  LandName.CRYSTAL_BASIN,
   LandName.SHADOW_MIRE,
 ];
