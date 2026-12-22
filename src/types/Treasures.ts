@@ -43,6 +43,9 @@ export interface Treasure {
   description: string;
   rules?: EffectRules;
   target?: MagicTargetType;
+  /** when it is true
+   *    for Artifacts it means +level, for example `Amulet of Protection +2` or `Amulet of Protection +3`
+   *    for Items is the charge of this item, for example how much charges do we have right now in `Wand of turn Undead` */
   isConsumable: boolean;
 }
 

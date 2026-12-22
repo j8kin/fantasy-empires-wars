@@ -174,7 +174,7 @@ const landRepository: Record<LandType, LandRecordType> = {
     description: 'A lush sanctuary bursting with wild growth, where nature unfurls in joyous, untamed abundance.',
     color: 0x32cd32, // Lime green
   },
-  [LandName.CRISTAL_BASIN]: {
+  [LandName.CRYSTAL_BASIN]: {
     alignment: Alignment.NEUTRAL,
     unitsToRecruit: [
       ...defaultUnitsToRecruit,
