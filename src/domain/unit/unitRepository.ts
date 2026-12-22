@@ -463,7 +463,7 @@ const MAGE_RECRUIT_TIME_BY_LAND: Partial<Record<HeroUnitType, Partial<Record<Lan
     [LandName.MISTY_GLADES]: 2,
   },
   [HeroUnitName.ENCHANTER]: {
-    [LandName.CRISTAL_BASIN]: 1,
+    [LandName.CRYSTAL_BASIN]: 1,
     [LandName.MISTY_GLADES]: 2,
     [LandName.VERDANT_GLADE]: 2,
     [LandName.LAVA]: 2,

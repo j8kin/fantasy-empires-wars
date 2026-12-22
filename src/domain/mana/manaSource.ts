@@ -20,7 +20,7 @@ const MANA_SOURCES: ManaSource[] = [
   {
     type: Mana.BLUE,
     heroTypes: [HeroUnitName.ENCHANTER],
-    landTypes: [LandName.CRISTAL_BASIN, LandName.MISTY_GLADES],
+    landTypes: [LandName.CRYSTAL_BASIN, LandName.MISTY_GLADES],
   },
   {
     type: Mana.GREEN,

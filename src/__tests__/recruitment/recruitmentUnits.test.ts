@@ -683,7 +683,7 @@ describe('Recruitment', () => {
         it.each([
           [LandName.SUN_SPIRE_PEAKS, HeroUnitName.CLERIC, 1],
           [LandName.HEARTWOOD_GROVE, HeroUnitName.DRUID, 1],
-          [LandName.CRISTAL_BASIN, HeroUnitName.ENCHANTER, 1],
+          [LandName.CRYSTAL_BASIN, HeroUnitName.ENCHANTER, 1],
           [LandName.VOLCANO, HeroUnitName.PYROMANCER, 1],
           [LandName.SHADOW_MIRE, HeroUnitName.NECROMANCER, 1],
 

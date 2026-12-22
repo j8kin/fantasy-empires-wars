@@ -365,7 +365,7 @@ Where `attrition_rate` = 10% / 7% / 5% for Regular / Veteran / Elite.
 
 | Land Type       | Alignment | Gold Range     | Key Recruits (Driven unit in parentheses)                                            |
 |-----------------|-----------|----------------|--------------------------------------------------------------------------------------|
-| Sun Spire Peaks | Lawful    | 1,000g (fixed) | Ward-hands, Dwarf, (Gargoyle), war machines, Hammer-Lord, Cleric                     |
+| Sunspire Peaks | Lawful    | 1,000g (fixed) | Ward-hands, Dwarf, (Gargoyle), war machines, Hammer-Lord, Cleric                     |
 | Golden Plains   | Lawful    | 500–600g       | Ward-hands, Warrior, Dwarf, (Golem), war machines, Fighter, Cleric, Druid, Enchanter |
 | Heartwood Grove | Lawful    | 1,000g (fixed) | Ward-hands, Elf, (Dendrite), war machines, Ranger, Druid                             |
 | Verdant Glade   | Lawful    | 500–600g       | Ward-hands, Elf, (Dendrite), war machines, Ranger, Cleric, Druid, Enchanter          |
@@ -396,7 +396,7 @@ When a land is permanently corrupted (Black magic Corruption spell), its recruit
 | Hills           | Rolling highlands shaped by time and storms, favored by scouts who read stories in every ridge.     |
 | Swamp           | Murk and moss entwine here, where each step sinks into whispers of forgotten, half-drowned tales.   |
 | Desert          | Endless dunes scorched by merciless suns, hiding relics swallowed by empires long fallen.           |
-| Sun Spire Peaks | Radiant heights bathed in celestial fire, said to echo with the hymns of the first dawn.            |
+| Sunspire Peaks | Radiant heights bathed in celestial fire, said to echo with the hymns of the first dawn.            |
 | Golden Plains   | Grasses shimmer like sun-forged metal, nurturing harvests blessed by the land's ancient warmth.     |
 | Heartwood Grove | The cradle of living forests, where colossal trees whisper the pulse of Orrivane itself.            |
 | Verdant Glade   | A lush sanctuary bursting with wild growth, where nature unfurls in joyous, untamed abundance.      |
@@ -956,13 +956,13 @@ See separate Spec file (TBD) for details.
 |------------|--------------------------------------------|----------------------------------------------------------------------------------------------|
 | Ward-hands | Any                                        | All lands                                                                                    |
 | Warrior    | Any (non-Driven)                           | Plains, Golden Plains, Crystal Basin, Misty Glades                                           |
-| Dwarf      | Any (non-Driven)                           | Mountains, Sun Spire Peaks, Golden Plains                                                    |
+| Dwarf      | Any (non-Driven)                           | Mountains, Sunspire Peaks, Golden Plains                                                    |
 | Orc        | Any (non-Driven)                           | Swamp, Volcano, Lava, Shadow Mire, Blighted Fen; corrupted lands                             |
 | Halfling   | Any (non-Driven)                           | Hills                                                                                        |
 | Elf        | Any (non-Driven)                           | Green Forest, Heartwood Grove, Verdant Glade                                                 |
 | Dark-Elf   | Any (non-Driven)                           | Dark Forest; corrupted Green Forest                                                          |
 | Golem      | Driven only                                | Plains, Swamp, Desert, Golden Plains, Crystal Basin, Misty Glades, Shadow Mire, Blighted Fen |
-| Gargoyle   | Driven only                                | Mountains, Hills, Sun Spire Peaks, Volcano, Lava                                             |
+| Gargoyle   | Driven only                                | Mountains, Hills, Sunspire Peaks, Volcano, Lava                                             |
 | Dendrite   | Driven only                                | Green Forest, Dark Forest, Heartwood Grove, Verdant Glade                                    |
 | Undead     | **Spell only** (Black magic Summon Undead) | Cannot be recruited — created exclusively via the Summon Undead spell (25 Black mana)        |
 

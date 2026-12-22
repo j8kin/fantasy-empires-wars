@@ -198,7 +198,7 @@ describe('castRedManaSpell', () => {
       [LandName.GOLDEN_PLAINS, RegularUnitName.DWARF],
       [LandName.HEARTWOOD_GROVE, RegularUnitName.ELF],
       [LandName.VERDANT_GLADE, RegularUnitName.ELF],
-      [LandName.CRISTAL_BASIN, RegularUnitName.WARRIOR],
+      [LandName.CRYSTAL_BASIN, RegularUnitName.WARRIOR],
       [LandName.MISTY_GLADES, RegularUnitName.WARRIOR],
       [LandName.SHADOW_MIRE, RegularUnitName.ORC],
       [LandName.BLIGHTED_FEN, RegularUnitName.ORC],

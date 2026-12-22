@@ -220,7 +220,7 @@ describe('Calculate Mana', () => {
         (player.playerProfile.type === HeroUnitName.CLERIC &&
           (l.type === LandName.SUN_SPIRE_PEAKS || l.type === LandName.GOLDEN_PLAINS)) ||
         (player.playerProfile.type === HeroUnitName.ENCHANTER &&
-          (l.type === LandName.CRISTAL_BASIN || l.type === LandName.MISTY_GLADES)) ||
+          (l.type === LandName.CRYSTAL_BASIN || l.type === LandName.MISTY_GLADES)) ||
         (player.playerProfile.type === HeroUnitName.DRUID &&
           (l.type === LandName.HEARTWOOD_GROVE || l.type === LandName.VERDANT_GLADE)) ||
         (player.playerProfile.type === HeroUnitName.PYROMANCER &&
